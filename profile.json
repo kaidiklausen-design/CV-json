@@ -1,0 +1,21 @@
+{
+    "fname": "Mari",
+    "lname": "Maasikas",
+    "age": 40,
+    "email": "mari.maasikas@example.com",
+    "skills": [
+        "Strong organizational and time management skills",
+        "Accuracy and attention to detail",
+        "Ability to work both independently and in a team",
+        "Positive and responsible work attitude",
+        "Fast learner with adaptability to new tasks",
+        "Process-oriented mindset and systematic approach"
+    ],
+
+
+    "languages": [
+        "English",
+        "Russian",
+        "Finnish"
+    ]
+}
